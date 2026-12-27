@@ -28,4 +28,9 @@ include-package-data = true
 
 [tool.setuptools.packages.find]
 where = ["."]
-include = ["app*", "config*"]
+include = [
+    "config",
+    "config.*",
+    "app",
+    "app.*",
+]
