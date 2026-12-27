@@ -1,0 +1,15 @@
+[project]
+name = "cleanzy-backend-cf"
+version = "0.1.0"
+description = "Cleenzy Django backend adapted for Cloudflare Python Workers"
+requires-python = ">=3.12"
+dependencies = [
+    "Django>=5.1,<6.0",
+    "djangorestframework>=3.15,<4.0",
+    "PyJWT>=2.9,<3.0",
+    "whitenoise>=6.7,<7.0",
+]
+
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"

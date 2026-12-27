@@ -1,0 +1,7 @@
+name = "cleanzy-backend-cf"
+main = "src/worker.py"
+compatibility_date = "2025-11-01"
+compatibility_flags = ["python_workers"]
+
+[observability]
+enabled = true
