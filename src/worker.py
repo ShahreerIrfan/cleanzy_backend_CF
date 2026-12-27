@@ -1,12 +1,10 @@
 import os
-from workers import WorkerEntrypoint
-import asgi
+
+from django.core.wsgi import get_wsgi_application
+from workers import wsgi
 
 os.environ.setdefault("DJANGO_SETTINGS_MODULE", "config.settings")
 
-from config.asgi import application
+app = get_wsgi_application()
 
-
-class Default(WorkerEntrypoint):
-    async def fetch(self, request):
-        return await asgi.fetch(application, request.js_object, self.env)
+Default = wsgi.entrypoint(app)
